@@ -477,15 +477,15 @@ main{
   </section>
 
   <section class="card">
-    <h2>الهدية</h2>
-    <p class="hint" id="lockText">الهدية هتتفتح أول يوم في 2027</p>
+    <h2>هديتك يا فوفتي</h2>
+    <p class="hint" id="lockText">جهزتها بنفسي، وجواها حاجات كاتبها لك من قلبي.</p>
     <div class="grid" id="lock">
       <div class="cell"><b data-v="d">0</b><span>يوم</span></div>
       <div class="cell"><b data-v="h">0</b><span>ساعة</span></div>
       <div class="cell"><b data-v="m">0</b><span>دقيقة</span></div>
       <div class="cell"><b data-v="s">0</b><span>ثانية</span></div>
     </div>
-    <div class="row"><button id="open" class="btn gold">افتحي مفاجأة 2027 🎁</button></div>
+    <div class="row"><button id="open" class="btn gold">افتحيها واقري 💝</button></div>
   </section>
 
   <div id="stage">
@@ -631,8 +631,8 @@ main{
   </div>
 </main>
 <div class="nav">
-  <button id="sNext">التالي</button>
-  <button id="sPrev" hidden>السابق</button>
+  <button id="sNext">كمّلي معايا 💌</button>
+  <button id="sPrev" hidden>اللي قبل كده</button>
 </div>
 
 <script>
@@ -744,7 +744,7 @@ function tick(){
   paint($('anniv'), parts(anniv.getTime() - Date.now()));
   const locked = !PREVIEW && Date.now() < NEW_YEAR.getTime();
   $('open').disabled = locked || open;
-  $('lockText').textContent = locked ? 'الهدية هتتفتح أول يوم في 2027' : 'الهدية جاهزة، دوسي';
+  $('lockText').textContent = locked ? 'فاضلة شوية على أول يوم في ٢٠٢٧، وبعدها هتلاقيها مستنياكي.' : 'مستنياكي… دوسي واقري 💝';
   $('lock').style.display = locked ? '' : 'none';
   paint($('lock'), parts(NEW_YEAR.getTime() - Date.now()));
 }
@@ -1106,7 +1106,7 @@ if (!calmMotion) {
     });
     if (bar) bar.style.width = ((k + 1) / slides.length * 100) + '%';
     if (prevB) prevB.hidden = (k === 0);
-    if (nextB) nextB.textContent = (k >= slides.length - 1) ? 'خلصت 💞' : 'التالي';
+    if (nextB) nextB.textContent = (k >= slides.length - 1) ? 'وبس كده 💞' : 'كمّلي معايا 💌';
     var cur = slides[k];
     if (cur && cur.querySelector('#scratch') && typeof initScratch === 'function') setTimeout(initScratch, 320);
   }
